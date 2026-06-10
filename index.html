@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EL SA3EEDY STORE | متجر الصعيدي</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma, Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+}
+
+header{
+background:#0A2F7A;
+color:white;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.logo span{
+color:#FFD700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 10px;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(135deg,#0A2F7A,#1748B8);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:22px;
+color:#FFD700;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#FFD700;
+color:#000;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.section{
+padding:50px 8%;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:30px;
+color:#0A2F7A;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.price{
+color:#1748B8;
+font-weight:bold;
+font-size:18px;
+}
+
+.contact{
+background:white;
+padding:30px;
+border-radius:12px;
+max-width:600px;
+margin:auto;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.contact button{
+background:#0A2F7A;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+footer{
+background:#0A2F7A;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+🛒 <span>EL SA3EEDY</span> STORE
+</div>
+
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#products">المنتجات</a>
+<a href="#contact">تواصل معنا</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>EL SA3EEDY STORE</h1>
+<p>متجر الصعيدي | أفضل المنتجات بأفضل الأسعار</p>
+<a href="#products" class="btn">تسوق الآن</a>
+</section>
+
+<section class="section" id="products">
+<h2>المنتجات المميزة</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://picsum.photos/400/300?1">
+<div class="card-content">
+<h3>سماعات لاسلكية</h3>
+<p class="price">499 جنيه</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?2">
+<div class="card-content">
+<h3>ساعة ذكية</h3>
+<p class="price">799 جنيه</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?3">
+<div class="card-content">
+<h3>هاتف ذكي</h3>
+<p class="price">4999 جنيه</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2>تواصل معنا</h2>
+
+<div class="contact">
+<input type="text" placeholder="الاسم">
+<input type="email" placeholder="البريد الإلكتروني">
+<textarea rows="5" placeholder="اكتب رسالتك"></textarea>
+<button>إرسال</button>
+</div>
+</section>
+
+<footer>
+© 2026 EL SA3EEDY STORE | متجر الصعيدي
+</footer>
+
+</body>
+</html>
